@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Campus Lost & Found</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <h1>Campus Lost & Found</h1>
+
+  <form id="itemForm">
+    <input type="text" id="title" placeholder="Title" required>
+    
+    <textarea id="description" placeholder="Description" required></textarea>
+
+    <select id="category" required>
+      <option value="">Select Category</option>
+      <option value="Lost">Lost</option>
+      <option value="Found">Found</option>
+    </select>
+
+    <input type="text" id="location" placeholder="Location" required>
+
+    <input type="date" id="date" required>
+
+    <input type="text" id="contact" placeholder="Contact Info" required>
+
+    <button type="submit">Submit</button>
+  </form>
+
+  <hr>
+
+  <div id="items"></div>
+
+  <footer>
+    <p>©2026 QUEST INTERNATIONAL UNIVERSITY</p>
+  </footer>
+
+  <script src="js/app.js?v=3" defer></script>
+
+</body>
+</html>
